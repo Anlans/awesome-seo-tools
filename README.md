@@ -73,6 +73,7 @@ A curated list of awesome SEO tools, crawlers, and free utilities for search mar
 
 ## Free SEO Utilities
 
+- [Digital Scholar Event Schema Generator](https://digitalscholar.in/event-schema-generator/) - Generates copyable Schema.org Event JSON-LD from event details in a free browser form.
 - [PageSpeed Insights](https://pagespeed.web.dev/) - Lab and field data for Core Web Vitals from Google.
 - [Rich Results Test](https://search.google.com/test/rich-results) - Validates structured data for Google rich results.
 - [Mobile-Friendly Test](https://search.google.com/test/mobile-friendly) - Checks mobile usability of any URL.
