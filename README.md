@@ -64,6 +64,7 @@ A curated list of awesome SEO tools, crawlers, and free utilities for search mar
 
 ## Content Optimization & AI
 
+- [Am I the Answer](https://amitheanswer.com/) - Checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 - [SurferSEO](https://surferseo.com/) - On-page optimization with content score against top-ranking competitors.
 - [Clearscope](https://www.clearscope.com/) - Content optimization with keyword relevance and readability scoring.
 - [MarketMuse](https://www.marketmuse.com/) - AI-driven content strategy and topic modeling.
